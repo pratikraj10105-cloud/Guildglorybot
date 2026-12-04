@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff"><title>Payment | GOJO GUILD GLORY</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="index.html"><span class="brand-mark">♛</span><span>GOJO GUILD GLORY<small>RULE THE GUILD</small></span></a>
+<nav class="desktop-nav"><a href="index.html">Home</a><a href="packages.html">Packages</a><a href="how-it-works.html">How It Works</a><a href="faq.html">FAQ</a><a href="my-orders.html">My Orders</a><a href="support.html">Support</a></nav>
+<a class="btn btn-gold" href="packages.html">Get Started →</a>
+</div></header>
+<nav class="mobile-nav"><a href="index.html"><span>⌂</span>Home</a><a href="packages.html"><span>♢</span>Packages</a><a href="how-it-works.html"><span>⚡</span>Steps</a><a href="my-orders.html"><span>▤</span>Orders</a><a href="support.html"><span>✉</span>Support</a></nav>
+<main class="wrap">
+<section class="page-title"><h1>Payment Checkout</h1><p>Review your order and continue to Razorpay Checkout.</p></section>
+<section class="form-card"><div class="summary"><div class="summary-row"><span>Package</span><b data-package-name></b></div><div class="summary-row"><span>Glory</span><b data-package-glory></b></div><div class="summary-row total"><span>Amount payable</span><b data-package-price></b></div></div>
+<div class="notice">Payment status will remain pending until your payment is verified by a secure server-side integration. Do not treat a browser callback alone as proof of payment.</div>
+<button class="btn btn-gold" id="payNow" style="width:100%">Pay with Razorpay →</button><p class="hint">Set your public Razorpay Key ID and backend endpoint in assets/app.js before live use. Never add your Razorpay Secret Key or Telegram Bot Token here.</p></section>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-inner"><div><b>♛ GOJO GUILD GLORY</b><p class="hint">Premium Guild Glory packages.</p></div><div class="footer-links"><a href="about.html">About Us</a><a href="faq.html">FAQ</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="refund.html">Refund Policy</a><a href="https://t.me/GojoStoresOfficial" target="_blank" rel="noopener">Telegram</a></div></div><div class="copyright">© <span id="year"></span> GOJO GUILD GLORY. All rights reserved.</div></div></footer><script>document.getElementById("year").textContent=new Date().getFullYear()</script>
+<script src="assets/app.js"></script></body></html>
