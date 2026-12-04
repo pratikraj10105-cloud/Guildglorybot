@@ -1,7 +1,7 @@
 
 const CONFIG = {
   storeName: "GOJO GUILD GLORY",
-  razorpayKeyId: "YOUR_RAZORPAY_KEY_ID",
+  razorpayKeyId: "rzp_live_U7aUh3mjVZuRQw",
   // Configure a secure backend endpoint before enabling live payments.
   // Never put Razorpay Secret or Telegram Bot Token in this frontend file.
   backendOrderEndpoint: "",
